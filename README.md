@@ -1,59 +1,41 @@
 # Web Development Journey
 
-A structured journey of learning modern web development through hands-on practice, projects, and software-engineering fundamentals.
+A hands-on journey through modern web development, focused on building practical applications and developing strong software-engineering fundamentals.
 
 ## Goal
 
-Develop strong frontend and backend engineering skills and build reliable, maintainable, production-quality web applications.
+Develop the skills to design, build, test and maintain reliable web applications.
 
 ## Technology Roadmap
 
-### Frontend
-- HTML
-- CSS
-- JavaScript
-- TypeScript
-- React
+**Frontend:** HTML · CSS · JavaScript · TypeScript · React
 
-### Backend
-- Node.js
-- Express.js
-- REST APIs
-- PostgreSQL
+**Backend:** Node.js · Express.js · REST APIs · PostgreSQL
 
-### Supporting Skills
-- Git & GitHub
-- Debugging and testing
-- Authentication and security
-- Deployment
-- Basic system design
+**Supporting Skills:** Git & GitHub · Testing · Debugging · Authentication · Security · Deployment · System Design
 
 ## Learning Progress
 
 ### HTML
-- [x] HTML fundamentals
+- [x] Fundamentals and document structure
 - [x] Semantic HTML
-- [x] Links and images
-- [x] Lists and tables
-- [x] Forms
+- [x] Links, images, lists and tables
+- [x] Forms and attributes
 - [x] Accessibility basics
-- [x] HTML attributes and page structure
 
 ### CSS
-- [x] CSS fundamentals
-- [x] Selectors, cascade and specificity
-- [x] Inheritance and box model
-- [x] Display and positioning
+- [x] Fundamentals, selectors and specificity
+- [x] Cascade and inheritance
+- [x] Box model, display and positioning
 - [x] Flexbox and CSS Grid
-- [x] Responsive design
+- [x] Responsive design and relative units
 - [x] CSS architecture
-- [x] Relative CSS units
 
 ### JavaScript
 - [x] Fundamentals
 - [x] DOM manipulation
 - [x] Events and forms
-- [x] Input handling and basic validation
+- [x] Input handling and validation
 - [x] DOM state and JavaScript logic
 - [x] localStorage
 - [x] Asynchronous JavaScript
@@ -79,28 +61,36 @@ Develop strong frontend and backend engineering skills and build reliable, maint
 - [ ] Express.js
 - [ ] REST APIs
 - [ ] PostgreSQL
-- [ ] Authentication
+- [ ] Authentication and authorization
 - [ ] Security
 - [ ] Testing
 - [ ] Deployment
 
-## Daily Learning Log
+## Recent Progress
 
-### 22 December 2026 — Node.js Fundamentals
+### December 23, 2026 — Node.js Modules
 
-- Set up a dedicated Node.js fundamentals workspace.
-- Verified Node.js and npm installations.
-- Initialized a Node.js project using `npm init -y`.
-- Explored `package.json` and configured an npm start script.
-- Executed JavaScript files using Node.js.
+- Learned the fundamentals of CommonJS modules.
+- Practised `require()` and `module.exports`.
+- Created a reusable file-reading module using `fs.readFile()`.
+- Separated file-reading logic from command-line argument handling.
+- Connected custom modules using `require()`.
+- Tested successful file reading and error handling.
+- Reviewed asynchronous execution and non-blocking I/O.
+
+**Outcome:** Built and tested a two-file Node.js application with separated responsibilities and reusable functionality.
+
+### December 22, 2026 — Node.js Fundamentals
+
+- Set up a dedicated Node.js learning workspace.
+- Explored Node.js, V8 and the runtime environment.
 - Practised command-line arguments using `process.argv`.
-- Imported the built-in `fs` module using CommonJS `require()`.
-- Implemented a command-line file reader using asynchronous `fs.readFile()`.
-- Practised callbacks, UTF-8 file reading and error handling.
-- Handled missing filename arguments and missing files.
-- Tested successful and unsuccessful file-reading scenarios.
+- Used the built-in `fs` module.
+- Implemented asynchronous file reading.
+- Handled missing arguments and file-reading errors.
+- Configured and tested an npm start script.
 
-**Outcome:** Implemented and tested a working command-line file reader. Gained introductory practical experience with Node.js, built-in modules, asynchronous I/O and error handling.
+**Outcome:** Built a working command-line file reader and gained introductory experience with Node.js and asynchronous I/O.
 
 ## Projects
 
@@ -108,29 +98,28 @@ Develop strong frontend and backend engineering skills and build reliable, maint
 
 **Frontend: Completed**
 
-- Built the frontend using React, JavaScript, CSS and Vite.
-- Implemented dashboard, import history, import details and upload interfaces.
-- Added CSV upload, preview and client-side validation interactions.
+- Built using React, JavaScript, CSS and Vite.
+- Implemented dashboard, upload, import history and import details interfaces.
+- Added CSV upload, preview and client-side validation.
 - Implemented shared mock data and responsive layouts.
-- Tested important frontend workflows.
-- Built and committed the completed frontend.
+- Tested frontend workflows.
 
-**Backend: Planned / In Progress**
+**Backend: Planned**
 
-- [ ] Node.js and Express backend
-- [ ] REST API integration
-- [ ] PostgreSQL persistence
-- [ ] Authentication and authorization
-- [ ] Server-side CSV processing
-- [ ] Testing, security and deployment
+- Node.js and Express
+- REST APIs
+- PostgreSQL persistence
+- Authentication and authorization
+- Server-side CSV processing
+- Testing, security and deployment
 
 ## Engineering Principles
 
-- Understand before memorizing.
+- Understand concepts before applying them.
 - Write clean and maintainable code.
-- Use Git consistently.
 - Debug systematically.
 - Test important functionality.
+- Use Git consistently.
 - Build incrementally.
-- Prefer strong fundamentals over unnecessary complexity.
+- Prioritize strong fundamentals.
 - Measure progress through practical implementation and independent problem-solving.
