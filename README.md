@@ -38,7 +38,7 @@ Develop the skills to design, build, test and maintain reliable web applications
 - [x] Input handling and validation
 - [x] DOM state and JavaScript logic
 - [x] localStorage
-- [x] Asynchronous JavaScript
+- [ ] Asynchronous JavaScript — in progress
 - [ ] APIs
 - [ ] Modern JavaScript
 
@@ -67,6 +67,21 @@ Develop the skills to design, build, test and maintain reliable web applications
 - [ ] Deployment
 
 ## Recent Progress
+
+### December 24, 2026 — Node.js and Asynchronous JavaScript
+
+- Reconstructed the two-file command-line file reader without copying the previous implementation.
+- Practised CommonJS module imports and exports.
+- Verified successful file reading, missing-file handling and missing-argument handling.
+- Explored synchronous and asynchronous callbacks.
+- Practised event-loop execution order with `setTimeout()`.
+- Learned the difference between microtasks and timer callbacks.
+- Explored Promise states: pending, fulfilled and rejected.
+- Practised Promise creation, `.then()`, `.catch()` and Promise chaining.
+- Tested both successful and rejected Promise execution.
+- Created `async-practice.js` to preserve practical examples.
+
+**Outcome:** reconstructed and tested the file-reader application, and gained introductory practical experience with callbacks, event-loop scheduling and Promises.
 
 ### December 23, 2026 — Node.js Modules
 
