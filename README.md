@@ -68,9 +68,22 @@ Develop the skills to design, build, test and maintain reliable web applications
 
 ## Recent Progress
 
+### December 25, 2026 — Asynchronous JavaScript and Async/Await
+
+- Reviewed Promise execution order and the distinction between synchronous execution, microtasks and timer callbacks.
+- Learned that async functions always return Promises.
+- Practised handling fulfilled and rejected Promises using `.then()` and `.catch()`.
+- Implemented error handling using `try/catch` with `async/await`.
+- Compared Promise chaining with async/await.
+- Introduced the Promise-based Node.js file-system API using `node:fs/promises`.
+- Converted callback-based file reading into an async/await implementation.
+- Tested successful file reading and missing-file error handling.
+
+**Outcome:** Implemented and tested Promise-based file reading using async/await and try/catch. Gained introductory practical experience with asynchronous error handling and Promise-based APIs.
+
 ### December 24, 2026 — Node.js and Asynchronous JavaScript
 
-- Reconstructed the two-file command-line file reader without copying the previous implementation.
+- Reconstructed the two-file command-line file reader with minor guidance.
 - Practised CommonJS module imports and exports.
 - Verified successful file reading, missing-file handling and missing-argument handling.
 - Explored synchronous and asynchronous callbacks.
@@ -81,7 +94,7 @@ Develop the skills to design, build, test and maintain reliable web applications
 - Tested both successful and rejected Promise execution.
 - Created `async-practice.js` to preserve practical examples.
 
-**Outcome:** reconstructed and tested the file-reader application, and gained introductory practical experience with callbacks, event-loop scheduling and Promises.
+**Outcome:** Reconstructed and tested the file-reader application, and gained introductory practical experience with callbacks, event-loop scheduling and Promises.
 
 ### December 23, 2026 — Node.js Modules
 
@@ -94,18 +107,6 @@ Develop the skills to design, build, test and maintain reliable web applications
 - Reviewed asynchronous execution and non-blocking I/O.
 
 **Outcome:** Built and tested a two-file Node.js application with separated responsibilities and reusable functionality.
-
-### December 22, 2026 — Node.js Fundamentals
-
-- Set up a dedicated Node.js learning workspace.
-- Explored Node.js, V8 and the runtime environment.
-- Practised command-line arguments using `process.argv`.
-- Used the built-in `fs` module.
-- Implemented asynchronous file reading.
-- Handled missing arguments and file-reading errors.
-- Configured and tested an npm start script.
-
-**Outcome:** Built a working command-line file reader and gained introductory experience with Node.js and asynchronous I/O.
 
 ## Projects
 

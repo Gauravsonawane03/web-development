@@ -1,3 +1,4 @@
+const fs = require("node:fs/promises");
 //Callback and timer example
 console.log("A");
 setTimeout(() => {
@@ -19,7 +20,7 @@ const task = new Promise((resolve, reject) => {
   if (success) {
     resolve("Task completed");
   } else {
-    reject("Task failed");
+    reject(new Error("Task failed"));
   }
 });
 
@@ -28,7 +29,7 @@ task
     console.log(result);
   })
   .catch((error) => {
-    console.error(error);
+    console.error(error.message);
   });
 
 //Promise chaining
@@ -44,3 +45,51 @@ Promise.resolve(5)
   .then((value) => {
     console.log(value);
   });
+
+//Async/Await
+async function getData(success) {
+  if (success) {
+    return "Data Loaded";
+  } else {
+    throw new Error("Failed to load data");
+  }
+}
+
+// Success handling
+getData(true)
+  .then((result) => {
+    console.log(result);
+  })
+  .catch((error) => {
+    console.error(error.message);
+  });
+
+// Error handling
+getData(false)
+  .then((result) => {
+    console.log(result);
+  })
+  .catch((error) => {
+    console.error(error.message);
+  });
+//Async/Await with try/catch
+async function displayData(success) {
+  try {
+    const result = await getData(success);
+    console.log(result);
+  } catch (error) {
+    console.error(error.message);
+  }
+}
+displayData(true);
+displayData(false);
+// Promise-based file reading
+async function readFileAsync(fileName) {
+  try {
+    const data = await fs.readFile(fileName, "utf-8");
+    console.log(data);
+  } catch (error) {
+    console.error(error.message);
+  }
+}
+readFileAsync("sample.txt");
